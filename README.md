@@ -64,4 +64,4 @@ python test.py
 
 ## Not
 
-Kişisel bir öğrenme projesi, lisans dosyası yok; kendi projelerinde serbestçe kullanabilirsin. Tüm görseller ve açıklamalar NASA'nın APOD arşivine aittir.
+Kişisel bir öğrenme projesi, lisans dosyası yok. Tüm görseller ve açıklamalar NASA'nın APOD arşivine aittir.
